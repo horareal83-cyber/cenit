@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CÉNIT · Catálogo de datos territoriales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>CÉNIT</h1>
+    <p>Sistema Integral de Conocimiento e Inteligencia Territorial</p>
+    <p class="sub">Catálogo abierto de datos de Rionegro y el Altiplano Antioqueño, con su procedencia documentada.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Filtros">
+    <input id="buscar" type="search" placeholder="Buscar capa o entidad" aria-label="Buscar">
+    <div id="dims" class="chips" role="group" aria-label="Dimensión"></div>
+  </section>
+
+  <section>
+    <h2>Capas de datos <span id="n1" class="count"></span></h2>
+    <div id="capas" class="grid"></div>
+  </section>
+
+  <section class="gov">
+    <h2>Políticas públicas y gobernanza <span id="n2" class="count"></span></h2>
+    <p class="note">Normativa, POT y acuerdos que enmarcan el uso del territorio.</p>
+    <div id="politicas" class="grid"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  Fase 1 · Datos en proceso de verificación. Cada ficha indica su estado.
+</footer>
+
+<dialog id="ficha"></dialog>
+<script src="app.js"></script>
+</body>
+</html>
